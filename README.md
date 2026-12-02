@@ -15,7 +15,6 @@ B.Tech IT @ Kalasalingam Academy of Research and Education · Web Developer @ Pi
 - 🔻 **Cut Firestore reads by ~70%** at Vizhi XR by eliminating redundant queries from repeated clicks
 - 📱 **Published an Android marketplace app** (Roots) with buyer, seller and admin flows
 - 🏆 **Built the hackathon platform** (SANA) used to run college events at Pixelit, including bulk certificate generation
-- 🎓 CGPA **8.86** · B.Tech Information Technology
 
 ---
 
@@ -71,12 +70,6 @@ One app for students to discover active clubs and upcoming events. *In developme
 ![Skills](https://skillicons.dev/icons?i=react,js,html,css,vite,tailwind,nodejs,express,mongodb,firebase,java,py,c,cpp,git,github,figma&perline=9)
 
 **Mobile:** React Native, Expo · **Web:** React, Vite, Tailwind · **Backend:** Node, Express, REST, JWT · **Data:** MongoDB, Firebase · **Languages:** JavaScript, Java, Python, C, C++ · **Workflow:** Git, Figma, AI coding agents
-
----
-
-## 📊 GitHub
-
-<img src="https://ghstats.dev/api/card?username=gurugokul05&hide_border=true&hide_title=true&border_radius=13.5&hide=stars" alt="GitHub stats" />
 
 ---
 
